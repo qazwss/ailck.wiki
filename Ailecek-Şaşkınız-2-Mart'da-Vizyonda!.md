@@ -1,0 +1,6 @@
+# Ailecek Şaşkınız Filmi Full İzle
+Ailecek Şaşkınız, 2018 yılında beyazperde de gösterime giren aile komedi türünde yerli yapım bir filmdir. Murat Cemcir ve Ahmet Kural ikilisinin birlikte çektiği bir başka film olan bu yapımın yönetmenliğini ve senaristliğini Selçuk Aydemir üstleniyor. Bu keyifli komedi yapımının içine çeken bir başka noktası ise samimiyeti içermesi. Böyle yapımları son zamanlarda bulmak gerçekten çok zor oluyor. Her ne kadar Düğün Dernek serisi direk akla gelse de konu olarak pek de bir benzerlikleri bulunmuyor. 
+
+## Sansürsüz İzle
+
+Plusizle.com dan sansürsüz olarak izleyebileceğiniz bu yapımın konusu ise babasının kurduğu şirkette CEO görevi yapan şımarık bir yönetici çalışanlarını sürekli küçümse ve onlara kötü davranır. Tesadüftür ki çocukluk arkadaşı da bu şirkette finans müdürlüğü yapmaktadır. Arkadaşını uzun süre sonra yeniden gören CEO, artık bu dostluğu kimse ayıramayacaktır demektedir. Keyifli seyirler dileriz. İzlemek için [tıklayın](http://www.plusizle.com/ailecek-saskiniz-filmi-1080p-bipsiz-izle.html)
